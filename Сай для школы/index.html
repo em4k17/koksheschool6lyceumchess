@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="x0qX9AROsKnW6CbI5B-O9aRvcVtSY78hHDq6dLzJIGg" />
+    <title>Koskhe-School 6 Lyceum Chess</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1 class="logo-text">Koskhe-School 6 Lyceum Chess</h1>
+                    <!-- LOGO HERE -->
+                </div>
+                
+                <div class="header-right">
+                    <div class="chess-pieces">
+                        <span class="piece pawn">♟</span>
+                        <span class="piece knight">♞</span>
+                        <span class="piece bishop">♝</span>
+                        <span class="piece rook">♜</span>
+                        <span class="piece queen">♛</span>
+                        <span class="piece king">♚</span>
+                    </div>
+                    
+                    <button class="burger-menu" id="burgerMenu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Бургер-меню -->
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="trainers.html">Тренер</a></li>
+                <li><a href="achievements.html">Достижения</a></li>
+                <li><a href="players.html">Шахматисты нашей школы</a></li>
+                <li><a href="info.html">Доп. информация о шахматах</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Цитата -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote class="quote">
+                «Шахматы — это гимнастика для ума», — шестой чемпион мира Михаил Ботвинник.
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Видео-фон -->
+    <section class="video-hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-text">
+                    <h2>Добро пожаловать в нашу шахматную школу</h2>
+                    <p>Здесь дети изучают стратегию, развивают мышление и учатся принимать решения. Они тренируют внимание, логику и терпение, осваивают навыки планирования и анализа, участвуют в турнирах и соревнуются с равными себе, развивая уверенность и командный дух.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Слайдер -->
+    <section class="slider-section">
+        <div class="container">
+            <div class="slider-container">
+                <div class="slide active" data-page="trainers.html">
+    <div class="slide-background" style="background-image: url('photos/Бигожин\ Серик\ Канатович.jpg');"></div>
+    <div class="slide-content">
+        <h3>Наш тренер</h3>
+        <p>Опытный наставник с высоким уровем квалификации</p>
+        <a href="trainers.html" class="slide-button">Подробнее</a>
+    </div>
+</div>
+
+<div class="slide" data-page="achievements.html">
+    <div class="slide-background" style="background-image: url('photos/2\ место\ на\ соревнованиях.jpg');"></div>
+    <div class="slide-content">
+        <h3>Наши достижения</h3>
+        <p>Победы в турнирах и успехи наших учеников</p>
+        <a href="achievements.html" class="slide-button">Подробнее</a>
+    </div>
+</div>
+
+<div class="slide" data-page="players.html">
+    <div class="slide-background" style="background-image: url('photos/Ерденов\ Данияр.jpg');"></div>
+    <div class="slide-content">
+        <h3>Наши шахматисты</h3>
+        <p>Талантливые ученики и их успехи</p>
+        <a href="players.html" class="slide-button">Подробнее</a>
+    </div>
+</div>
+
+<div class="slide" data-page="info.html">
+    <div class="slide-background" style="background-image: url('photos/История\ щахмат.jpg');"></div>
+    <div class="slide-content">
+        <h3>О шахматах</h3>
+        <p>История, правила и польза шахмат</p>
+        <a href="info.html" class="slide-button">Подробнее</a>
+    </div>
+</div>
+            </div>
+            
+            <!-- Кнопки навигации слайдера -->
+            <button class="slider-nav prev" id="prevSlide">❮</button>
+            <button class="slider-nav next" id="nextSlide">❯</button>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок Кабинет -->
+    <section class="info-block">
+        <div class="container">
+            <h2 class="block-title">Кабинет</h2>
+            <div class="block-content">
+                <div class="block-video">
+                    <video autoplay muted loop>
+                        <source src="videos/кабинет.MP4" type="video/mp4">
+                        <!-- Место для видео кабинета -->
+                    </video>
+                </div>
+                <div class="block-text">
+                    <p>Наш шахматный кабинет — это уютное и современное пространство, созданное специально для обучения. Здесь царит атмосфера сосредоточенности и увлеченности. Удобные столы, хорошее освещение и специальные доски создают идеальные условия для занятий. В кабинете есть библиотека шахматной литературы и компьютеры с шахматными программами для анализа партий.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок Наши уроки -->
+    <section class="info-block">
+        <div class="container">
+            <h2 class="block-title">Наши уроки</h2>
+            <div class="block-content">
+                <div class="block-video">
+                    <video autoplay muted loop>
+                        <source src="videos/Урок.MP4" type="video/mp4">
+                        <!-- Место для видео уроков -->
+                    </video>
+                </div>
+                <div class="block-text">
+                    <p>Наши уроки проходят в игровой и увлекательной форме. Мы начинаем с основ — знакомим детей с фигурами и правилами, затем постепенно переходим к стратегии и тактике. На занятиях дети не только играют, но и решают шахматные задачи, анализируют партии великих мастеров, участвуют в турнирах. Мы развиваем логическое мышление, память, концентрацию внимания и умение принимать решения.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тест для родителей -->
+    <section class="test-section">
+        <div class="container">
+            <div class="test-container">
+                <h2>Подходят ли вашему ребёнку шахматы?</h2>
+                <div id="quiz-container">
+                    <div class="question active" data-question="0">
+                        <p>Любит ли ваш ребёнок придумывать новые идеи?</p>
+                        <div class="answers">
+                            <button class="answer-btn" data-value="2">Да</button>
+                            <button class="answer-btn" data-value="1">Иногда</button>
+                            <button class="answer-btn" data-value="0">Нет</button>
+                        </div>
+                    </div>
+                    <div class="question" data-question="1">
+                        <p>Интересуется ли ребёнок логическими задачами?</p>
+                        <div class="answers">
+                            <button class="answer-btn" data-value="2">Да</button>
+                            <button class="answer-btn" data-value="1">Иногда</button>
+                            <button class="answer-btn" data-value="0">Нет</button>
+                        </div>
+                    </div>
+                    <div class="question" data-question="2">
+                        <p>Умеет ли ребёнок концентрироваться на одном занятии?</p>
+                        <div class="answers">
+                            <button class="answer-btn" data-value="2">Да</button>
+                            <button class="answer-btn" data-value="1">Иногда</button>
+                            <button class="answer-btn" data-value="0">Нет</button>
+                        </div>
+                    </div>
+                    <div class="question" data-question="3">
+                        <p>Нравится ли ребёнку играть в настольные игры?</p>
+                        <div class="answers">
+                            <button class="answer-btn" data-value="2">Да</button>
+                            <button class="answer-btn" data-value="1">Иногда</button>
+                            <button class="answer-btn" data-value="0">Нет</button>
+                        </div>
+                    </div>
+                    <div class="question" data-question="4">
+                        <p>Любит ли ребёнок учиться новому?</p>
+                        <div class="answers">
+                            <button class="answer-btn" data-value="2">Да</button>
+                            <button class="answer-btn" data-value="1">Иногда</button>
+                            <button class="answer-btn" data-value="0">Нет</button>
+                        </div>
+                    </div>
+                    <div class="question" data-question="5">
+                        <p>Умеет ли ребёнок ждать своей очереди?</p>
+                        <div class="answers">
+                            <button class="answer-btn" data-value="2">Да</button>
+                            <button class="answer-btn" data-value="1">Иногда</button>
+                            <button class="answer-btn" data-value="0">Нет</button>
+                        </div>
+                    </div>
+                    <div class="question" data-question="6">
+                        <p>Интересуется ли ребёнок историями о стратегии и победе?</p>
+                        <div class="answers">
+                            <button class="answer-btn" data-value="2">Да</button>
+                            <button class="answer-btn" data-value="1">Иногда</button>
+                            <button class="answer-btn" data-value="0">Нет</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="quiz-result" class="quiz-result" style="display: none;">
+                    <h3>Результат теста</h3>
+                    <p id="result-text"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <footer class="footer">
+        <div class="container">
+            <div class="contacts">
+                <h3>Свяжитесь с нами</h3>
+                <div class="contact-links">
+                    <a href="#" class="contact-link whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        WhatsApp: +7 747 244 6547 
+                    </a>
+                    <a href="https://www.instagram.com/kokscheschool6?igsh=MXh0N25lNnZtOTJzag==" class="contact-link instagram">
+                        <i class="fab fa-instagram"></i>
+                        Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
